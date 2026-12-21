@@ -773,3 +773,181 @@
     .tabbar{padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}
     .sheet{padding-bottom:calc(26px + env(safe-area-inset-bottom,0px))}
   }
+
+  /* ===== MODE RINGKAS & MINIMALIS =====
+     Lapisan terakhir: jarak lebih rapat, ukuran huruf/ikon lebih kecil,
+     tanpa gradasi & bayangan dekoratif. Hapus blok ini untuk kembali ke tampilan sebelumnya. */
+  :root{--r-lg:14px;--r-md:12px;--r-sm:9px;--shadow:0 1px 3px rgba(16,36,58,.08);--shadow-sm:none;--line:#e6ebf0}
+  .screen-wrap{background:#f5f7fa}
+  .screen:not(#splash){background:transparent}
+
+  /* header */
+  .app-header{background:#0b5fa8;border-bottom:2px solid var(--gold);box-shadow:none}
+  .app-header::after{display:none}
+  .brand{padding:8px 14px}
+  .brand-name{font-size:20px;letter-spacing:-.4px}
+  .brand-tag{font-size:9px;letter-spacing:1px;margin-top:3px}
+  .brand-emblem{width:34px;height:34px;flex:0 0 34px;padding:2px;box-shadow:none}
+  .page-title{font-size:16px;padding:12px 14px 6px;background:none;color:var(--ink);-webkit-background-clip:initial;background-clip:initial}
+  .appbar{padding:4px 14px 8px;gap:10px}
+  .appbar .back{width:32px;height:32px;flex:0 0 32px;border-radius:9px;background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+  .appbar .back svg{width:18px;height:18px}
+  .appbar h1{font-size:16px;color:var(--ink)}
+  .appbar .sub{font-size:11px}
+
+  /* sambutan & profil */
+  .welcome,.profile-card{margin:12px 14px 0;padding:10px 12px;gap:10px;border-radius:var(--r-md);
+    background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+  .profile-card{margin-top:0}
+  .welcome::before,.welcome::after,.profile-card::before,.profile-card::after{display:none}
+  .welcome-avatar{width:36px;height:36px;flex:0 0 36px;border-radius:10px;font-size:13px;background:var(--blue-50);color:var(--blue-700);border:none}
+  .welcome-k{font-size:11px;color:var(--muted)}
+  .welcome-n{font-size:14px;margin-top:0}
+
+  /* beranda */
+  .dash-head{font-size:10.5px;padding:14px 14px 6px;color:var(--muted)}
+  .dash-grid{gap:8px;padding:0 14px}
+  .dash-grid + .dash-grid{margin-top:8px}
+  .dash-card,.dash-card.wide{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);box-shadow:none;
+    flex-direction:row;justify-content:flex-start;align-items:center;gap:10px;padding:10px 12px}
+  .dash-card:hover{transform:none;box-shadow:none;border-color:var(--blue-100)}
+  .dash-card .gi,.dash-card.wide .gi{width:30px;height:30px;margin:0}
+  .dash-card .gi svg,.dash-card.wide .gi svg{width:26px;height:26px}
+  .dash-card .dc-label{font-size:12px;letter-spacing:.3px;text-align:left}
+  .dash-card .dc-sub{font-size:10.5px;text-align:left}
+  .dash-grid > .dash-card:only-child{width:auto;justify-self:stretch}
+
+  /* bagian umum */
+  .section{padding:12px 14px 4px}
+  .section-title{font-size:14px}
+  .section-sub{font-size:11px;margin-bottom:8px}
+  .sec-head{margin:0 0 8px}
+
+  /* kategori retribusi: 3 kolom ringkas */
+  .cat,.cat:nth-of-type(n){background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:10px;margin-bottom:10px;box-shadow:none}
+  .cat .ct{font-size:11px;margin-bottom:8px;gap:6px}
+  .cat .ct .bar{height:11px;width:3px}
+  .cat-grid{grid-template-columns:repeat(3,1fr);gap:6px}
+  .citem{padding:8px 4px;gap:5px;border-radius:9px;background:transparent;border:1px solid transparent}
+  .citem:hover{background:var(--screen);border-color:var(--line)}
+  .citem .gi{width:28px;height:28px}
+  .citem .gi svg{width:24px;height:24px}
+  .citem span{font-size:10.5px;line-height:1.2}
+
+  /* daftar & kartu */
+  .filterbar{gap:6px;margin-bottom:8px}
+  .filters{gap:6px}
+  .fchip{padding:5px 10px;font-size:11px}
+  .fchip.on{background:var(--blue-600);box-shadow:none}
+  .ilist{gap:6px}
+  .icard{border:1px solid var(--line);box-shadow:none;border-radius:var(--r-md)}
+  .iimg{flex:0 0 68px;width:68px;min-height:68px}
+  .ibody{padding:7px 10px}
+  .iname{font-size:13px}
+  .ifoot{margin-top:5px}
+  .itag{background:none;padding:0}
+  .trx{padding:10px;gap:10px;margin-bottom:6px;border-radius:var(--r-md);box-shadow:none}
+  .trx .ic{width:34px;height:34px;flex:0 0 34px}
+  .trx .m .tt,.trx .r .amt{font-size:12.5px}
+  .approw{padding:10px 12px;margin-bottom:6px}
+  .approw .afoot{margin-top:7px}
+  .kcard{padding:8px 10px;margin-bottom:6px;box-shadow:none}
+  .kcard:hover,.entry-btn:hover{transform:none;box-shadow:none}
+  .entry-btn{padding:8px 10px;box-shadow:none;border-radius:var(--r-md)}
+  .hist,.docrow{padding:8px 10px;margin-bottom:6px}
+  .flowcard,.docbox{padding:10px 12px;margin-top:10px}
+  .empty{padding:24px 16px}
+  .empty svg{width:40px;height:40px;margin-bottom:8px}
+
+  /* menu akun */
+  .menucard{background:#fff;border:1px solid var(--line);margin-bottom:10px}
+  .menucard .ic.blue{background:var(--blue-50);color:var(--blue-600)}
+  .mitem{padding:10px 12px;gap:10px}
+  .mitem .ic{width:30px;height:30px;flex:0 0 30px;border-radius:8px}
+  .mitem .ic svg{width:16px;height:16px}
+  .mitem .mt{font-size:13px}
+  .akun-menu{margin:0 14px 12px;box-shadow:none}
+  .mon-card{margin:10px 14px;box-shadow:none}
+  .mon-head{background:#0b5fa8;padding:10px 12px}
+  .chart-card{margin:0 14px 10px;padding:12px;box-shadow:none;border-radius:var(--r-md)}
+  .akun-greeting,.info-section-head,.greeting-banner{padding:9px 14px;font-size:13px}
+
+  /* panduan */
+  .guide-hero{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none;padding:12px 14px;margin-bottom:12px;border-radius:var(--r-md)}
+  .guide-hero::after{display:none}
+  .guide-badge{color:var(--blue-700);background:var(--blue-50);border:none}
+  .guide-hero h2{font-size:15px;margin-top:8px}
+  .guide-hero p{color:var(--muted);font-size:12px;margin-top:4px}
+
+  /* formulir & tombol */
+  .field{margin-bottom:12px}
+  .label{font-size:10.5px;margin-bottom:5px}
+  .inp{padding:10px 12px;font-size:14px;border-radius:10px;border-width:1px}
+  .inp:focus{box-shadow:0 0 0 3px var(--blue-50)}
+  .btn{padding:12px;font-size:14px;border-radius:11px}
+  .btn-blue,.btn-gold,.btn-white{box-shadow:none}
+  .btn-blue{background:var(--blue-600)}
+  .btn-gold{background:var(--gold)}
+  .btn-logout{padding:11px;font-size:14px}
+  .btn-sm{padding:7px 10px;font-size:11px}
+  .footer-cta{padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px))}
+
+  /* hasil & tagihan */
+  .vehcard{box-shadow:none;border:1px solid var(--line);margin-bottom:10px}
+  .vehcard .top{background:#0b5fa8;padding:12px 14px}
+  .vehcard .top .plate-badge{font-size:16px;padding:5px 10px}
+  .vehcard .top .vname{margin-top:8px;font-size:14px}
+  .vehcard .photo-wrap{height:130px}
+  .billphoto{height:110px;margin-bottom:10px}
+  .vehcard .rows{padding:2px 14px}
+  .rowline{padding:8px 0;font-size:12.5px}
+  .totalbar{padding:10px 14px}
+  .totalbar .v{font-size:18px}
+  .billcard{padding:2px 12px;margin-bottom:10px;box-shadow:none}
+  .billrow{padding:8px 0}
+  .billrow.big .bv{font-size:15px}
+  .wajib{padding:10px 12px 4px}
+  .wajib li{font-size:11.5px;line-height:1.5;margin-bottom:4px}
+  .statusrow{margin-bottom:10px}
+  .note-warn,.note-ok,.form-error,.pf-err{padding:8px 10px;margin-bottom:8px;font-size:11.5px}
+  .receipt{padding:10px 14px;margin:14px 0}
+  .receipt .rr{padding:5px 0}
+
+  /* segmen tab */
+  .segment{margin:2px 14px 6px;padding:3px;border-radius:10px}
+  .segment button{padding:7px 6px;font-size:12px;border-radius:8px}
+  .segment button.on{box-shadow:0 1px 2px rgba(16,36,58,.08)}
+
+  /* lembar pembayaran */
+  .sheet{border-radius:18px 18px 0 0;padding:8px 16px 18px}
+  .grab{margin-bottom:10px}
+  .sheet h3{font-size:15px}
+  .sheet .ssub{margin-bottom:10px}
+  .paytotal{padding:10px 12px;margin-bottom:10px}
+  .paytotal .v{font-size:17px}
+  .paygroup{margin:10px 0 6px;font-size:10.5px}
+  .pm{padding:9px 10px;margin-bottom:6px;gap:10px;border-width:1px}
+  .pm .logo{width:32px;height:32px;flex:0 0 32px;font-size:10px}
+
+  /* sukses */
+  .check{width:72px;height:72px;margin-bottom:14px}
+  .check .inner{width:50px;height:50px}
+  .check svg{width:28px;height:28px}
+  #sukses h2{font-size:19px}
+
+  /* tab bar */
+  .tabbar{padding:5px 6px 6px;box-shadow:none}
+  .tab{gap:1px;font-size:10px;padding:3px 2px 1px}
+  .tab .ti,.tab img{width:22px;height:22px}
+  .tab.on::before{top:-5px;width:20px;height:2px;background:var(--blue-600)}
+  .tab.on .ti{fill:none}
+  @media (max-width:560px){
+    .tabbar{padding-bottom:calc(6px + env(safe-area-inset-bottom,0px))}
+  }
+  /* kartu 2 kolom: ikon di kiri, judul + keterangan bertumpuk di kanan */
+  .dash-card:not(.wide){display:grid;grid-template-columns:auto 1fr;column-gap:10px;row-gap:1px;align-items:center}
+  .dash-card:not(.wide) .gi{grid-row:span 2}
+  .dash-card:not(.wide) .dc-label{align-self:end}
+  .dash-card:not(.wide) .dc-sub{align-self:start}
+  .dash-card:not(.wide):not(:has(.dc-sub)) .gi{grid-row:auto}
+  .dash-card:not(.wide):not(:has(.dc-sub)) .dc-label{align-self:center}
